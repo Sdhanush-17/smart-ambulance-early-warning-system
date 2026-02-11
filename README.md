@@ -1,5 +1,8 @@
 Smart Ambulance Early Warning System
 
+
+Production-style machine learning pipeline for early detection of patient deterioration in smart ambulance environments.
+
 1. Overview
 
 This project implements an end-to-end machine learning pipeline designed to identify early signs of physiological deterioration during ambulance transport. The focus is not just on detecting extreme threshold breaches, but on capturing subtle trends that may indicate a patient is becoming unstable.
@@ -176,3 +179,4 @@ The plot below highlights detected anomalies alongside heart rate and oxygen sat
 
 - Safety Reflection → SAFETY.md  
 - Failure Analysis → FAILURE_ANALYSIS.md  
+
